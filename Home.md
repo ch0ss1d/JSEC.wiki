@@ -45,7 +45,17 @@ Usually dealing with criminal devices, internal investigations, collecting evide
 Codes, ciphers and other clandestine communications
 
 Cryptocurrency
+
 ...
+
+- Open Source Intelligence (OSINT)
+
+ - Internet off Things (IoT)
+The S is IOT stands for security
+
+Industrial Control Systems and Supervisory Control and Data Acquisition (ICS/SCADA)
+Securing the things that make civilized life possible. Factories, water treatment plants, power generation, power distribution, mining etc.
+
 
 ## Step 1: Work Backwards & Identify your Goal.
 The first step is to figure out what specialization and *role* you want to end up in. 
