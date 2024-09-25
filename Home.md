@@ -78,4 +78,9 @@ Beware, educational programs and even certification programs are always playing 
 4. Networking! Go to in person or virtual meetups and introduce yourself to people. Oftentimes companies offer $ incentives/bonuses to employees that refer someone to the company that ends up getting hired. 
 5. Make a list of companies that would be hiring for a role like yours. (For example, for Pen Testing, you can list out all Consultancies that offer Pen Test services, or big companies like Verizon that have internal pen test teams.) Reach out to them with an intro and your resume and ask them if they have any paid internships or junior positions (or w/e you are looking for). There's no loss in this and has landed people jobs in the past! 
   
-  
+#Commercial vs Government and Cleared work (USA Specific)
+1. USA Citizen
+2. Meet SEED 3 criteria
+3. Have an existing clearance or have a government agency or a defense contractor willing to sponsor them
+4. Ready to wait 3 to 13 months while clearance is investigated and adjudicated  
+5. join us https://www.reddit.com/r/SecurityClearance/new/
