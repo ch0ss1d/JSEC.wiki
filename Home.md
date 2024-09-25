@@ -43,6 +43,9 @@ Interview a few professionals in each field. Ask them things like:
 - What kind of potential for career growth over time is there for it? 
 - What's the market like? Are there entry level positions around? 
 - How long would it take to train up and become a strong candidate? 
+- Do you like to travel? Once a year? Once a month? Every other week?
+- Remote work - do want a job that allows working remotely? Completely onsite? Mix?
+- Do you want to be customer facing or internal?
 
 ## What if I am totally lost in technology? 
 You don't need to be a complete expert with years of experience in a given technology to become a security specialist. Having a security-centric background of knowledge (that you'll pick up) and approaching systems and programs from a security-centric perspective will allow you to see issues and solutions that others won't notice because that is not top of mind for them. 
