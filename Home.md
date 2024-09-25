@@ -1,7 +1,9 @@
 Welcome to the JSEC wiki!
 
 # Getting Started in Cyber Security
-Hold up! Which part of Cyber Security? There are various specializations within the field, each with their own study path and requirements. 
+### *_Hold up! Which part of Cyber Security?_* 
+
+There are various specializations within the field, each with their own study path and requirements. 
 
 See the [SANS Security Roadmap](https://www.sans.org/cyber-security-skills-roadmap/) for a visual, detailed breakdown. 
 
@@ -44,9 +46,13 @@ Interview a few professionals in each field. Ask them things like:
 
 ## What if I am totally lost in technology? 
 You don't need to be a complete expert with years of experience in a given technology to become a security specialist. Having a security-centric background of knowledge (that you'll pick up) and approaching systems and programs from a security-centric perspective will allow you to see issues and solutions that others won't notice because that is not top of mind for them. 
+
 If you'd like to get the basics of IT & Networking, check out a text book or youtube series on CompTIA Network+ material. 
+
 If you'd like to get the basics of programming, take a Python course on Udemy. 
+
 If you'd like a birds eye view of Cyber Security with a bit more detail, checkout books/videos on CompTIA Security+.
+
 However, I'd highly suggest to get a sense of where you want to go before investing a lot of time, money, or effort on a course or program. 
 
 ## Step 2: I have a target role. Now what? 
