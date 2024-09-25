@@ -8,9 +8,10 @@ There are various specializations within the field, each with their own study pa
 See the [SANS Security Roadmap](https://www.sans.org/cyber-security-skills-roadmap/) for a visual, detailed breakdown. 
 
 A *very* general breakdown: 
-- Offensive Security (Penetration Testing, Vulnerability Assessments)
+- Offensive Security (Penetration Testing, Red Team, Vulnerability Assessments)
 
 Finding bugs/weaknesses and reporting them to clients. 
+
 - Incident Response 
 
 The ppl who fly in when a breach has happened and help to figure out if the intruders are still there, what did they manage to do, and how to prevent it in the future. 
@@ -20,6 +21,7 @@ Setting up security barriers, monitoring logs and alerts to identify and stop ma
 - Management/Leadership 
 
 The managers who know just enough of everything to be able to piece the team together and plan out strategic goals. 
+
 - Security Engineering 
 
 Working on the inside to actually fix security problems and setup guardrails.
@@ -28,10 +30,22 @@ Working on the inside to actually fix security problems and setup guardrails.
 Studying the activity of malicious actors around the world, by industry and other metrics, in order to better inform clients on emerging threats.
 - Reverse Engineering 
 
-Dissecting viruses to understand how they work and how to stop them.  
+Dissecting viruses, malware or malicious code to understand how they work and how to stop them. 
+ 
 - Forensics
 
-Usually dealing with criminal devices, collecting evidence, often with traumatizing content. 
+Usually dealing with criminal devices, internal investigations, collecting evidence, often with *VERY* traumatizing content. 
+
+- Policy
+
+- Secure Code Development
+
+- Cryptography
+
+Codes, ciphers and other clandestine communications
+
+Cryptocurrency
+...
 
 ## Step 1: Work Backwards & Identify your Goal.
 The first step is to figure out what specialization and *role* you want to end up in. 
@@ -78,7 +92,7 @@ Beware, educational programs and even certification programs are always playing 
 4. Networking! Go to in person or virtual meetups and introduce yourself to people. Oftentimes companies offer $ incentives/bonuses to employees that refer someone to the company that ends up getting hired. 
 5. Make a list of companies that would be hiring for a role like yours. (For example, for Pen Testing, you can list out all Consultancies that offer Pen Test services, or big companies like Verizon that have internal pen test teams.) Reach out to them with an intro and your resume and ask them if they have any paid internships or junior positions (or w/e you are looking for). There's no loss in this and has landed people jobs in the past! 
   
-#Commercial vs Government and Cleared work (USA Specific)
+# Commercial vs Government and Cleared work (USA Specific)
 1. USA Citizen
 2. Meet SEED 3 criteria
 3. Have an existing clearance or have a government agency or a defense contractor willing to sponsor them
