@@ -7,20 +7,28 @@ See the [SANS Security Roadmap](https://www.sans.org/cyber-security-skills-roadm
 
 A *very* general breakdown: 
 - Offensive Security (Penetration Testing, Vulnerability Assessments)
+
 Finding bugs/weaknesses and reporting them to clients. 
 - Incident Response 
+
 The ppl who fly in when a breach has happened and help to figure out if the intruders are still there, what did they manage to do, and how to prevent it in the future. 
 - Security Operations Analyst (SOC)
+
 Setting up security barriers, monitoring logs and alerts to identify and stop malicious activity.  
 - Management/Leadership 
+
 The managers who know just enough of everything to be able to piece the team together and plan out strategic goals. 
 - Security Engineering 
+
 Working on the inside to actually fix security problems and setup guardrails.
 - Threat Intelligence 
+
 Studying the activity of malicious actors around the world, by industry and other metrics, in order to better inform clients on emerging threats.
 - Reverse Engineering 
+
 Dissecting viruses to understand how they work and how to stop them.  
 - Forensics
+
 Usually dealing with criminal devices, collecting evidence, often with traumatizing content. 
 
 ## Step 1: Work Backwards & Identify your Goal.
