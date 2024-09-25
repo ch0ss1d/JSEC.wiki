@@ -102,5 +102,7 @@ Volunteer/Help at Security Conferences
 1. USA Citizen
 2. Meet SEED 3 criteria
 3. Have an existing clearance or have a government agency or a defense contractor willing to sponsor them
-4. Ready to wait 3 to 13 months while clearance is investigated and adjudicated  
+4. Ready to wait 3 weeks to 3 years while clearance is investigated and adjudicated  
 5. join us https://www.reddit.com/r/SecurityClearance/new/
+
+Working for a defense contractor vs working for a government agency
