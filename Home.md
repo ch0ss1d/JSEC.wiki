@@ -11,7 +11,7 @@ A *very* general breakdown:
 - Offensive Security (Penetration Testing, Red Team, Vulnerability Assessments)
 Finding bugs/weaknesses and reporting them to clients. 
 
-- Incident Response 
+- Incident Response
 The people who fly in when a breach has happened and help to figure out if the intruders are still there, what did they manage to do, and how to prevent it in the future. 
 
 - Security Operations Analyst (SOC)
