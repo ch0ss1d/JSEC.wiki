@@ -13,24 +13,35 @@ Finding bugs/weaknesses and reporting them to clients.
 
 - Incident Response
 
-The people who fly in when a breach has happened and help to figure out if the intruders are still there, what did they manage to do, and how to prevent it in the future. 
+The people who fly in when a breach has happened and help to figure out if the intruders are still there, what did they manage to do, and how to prevent it in the future.
+
 
 - Security Operations Analyst (SOC)
+
 Setting up security barriers, monitoring logs and alerts to identify and stop malicious activity.  
 
-- Management/Leadership 
+- Management/Leadership
+
 The managers who know just enough of everything to be able to piece the team together and plan out strategic goals. 
 
-- Security Engineering 
+
+- Security Engineering
+
 Working on the inside to actually fix security problems and setup guardrails.
 
-- Threat Intelligence 
+
+- Threat Intelligence
+
 Studying the activity of malicious actors around the world, by industry and other metrics, in order to better inform clients on emerging threats. Cataloging threat actors by their TTPs.
 
-- Reverse Engineering 
+
+- Reverse Engineering
+
 Dissecting viruses, malware or malicious code to understand how they work and how to stop them. 
+
  
 - Forensics
+
 Usually dealing with criminal devices, internal investigations, collecting evidence, often with *VERY* traumatizing content. 
 
 - Policy
@@ -38,18 +49,23 @@ Usually dealing with criminal devices, internal investigations, collecting evide
 - Secure Code Development
 
 - Cryptography
+
 Codes, ciphers and other clandestine communications
+
 
 - Cryptocurrency
 
 ...
 
+
 - Open Source Intelligence (OSINT)
 
- - Internet off Things (IoT)
+- Internet off Things (IoT)
+
 The S is IOT stands for security
 
-Industrial Control Systems and Supervisory Control and Data Acquisition (ICS/SCADA)
+- Industrial Control Systems and Supervisory Control and Data Acquisition (ICS/SCADA)
+
 Securing the things that make civilized life possible. Factories, water treatment plants, power generation, power distribution, mining etc.
 
 
