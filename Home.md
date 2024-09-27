@@ -9,6 +9,7 @@ See the [SANS Security Roadmap](https://www.sans.org/cyber-security-skills-roadm
 
 A *very* general breakdown: 
 - Offensive Security (Penetration Testing, Red Team, Vulnerability Assessments)
+
 Finding bugs/weaknesses and reporting them to clients. 
 
 - Incident Response
@@ -107,7 +108,7 @@ It really varies between the various fields.
 For some, like Offensive Security / Penetration Testing, a certification like the [OSCP+](https://www.offsec.com/courses/campaigns/pen-200/?utm_campaign=Google-Ads_Brand_PPC_PWK_2020_Update_NAM=&utm_medium=cpc=&utm_source=google=&utm_source=adwords&utm_term=kwd=oscp:cid-9248778671:kwd-314572348942:dev-c:mt-e&utm_campaign=Brand_PPC_PWK_2020_Update_USA&utm_medium=ppc&utm_content=crid=416866894009&hsa_mt=e&hsa_ad=416866894009&hsa_net=adwords&hsa_src=g&hsa_kw=oscp&hsa_tgt=kwd-314572348942&hsa_cam=9248778671&hsa_acc=7794287291&hsa_ver=3&hsa_grp=92741699943&gad_source=1&gclid=CjwKCAjw6c63BhAiEiwAF0EH1Al6yCZsWJLJ6YXZDkZIxLDnzhUe4PI6mkkYPDcK8zdgCWH8wRMYmBoCqlIQAvD_BwE) would help you stand out as a strong candidate that is able to conduct a pen test and create a report. 
 In other areas, having a strong knowledge in a subset of tools and techniques is what is required to stand out.
 
-Beware, educational programs and even certification programs are always playing catch up to what is actually needed in the field. That is why the best place to start is with the people that are actually working in the field and can describe for you what is needed, or the companies that can tell you what they're looking for. 
+> :warning: **Beware!:**, educational programs and even certification programs are always playing catch up to what is actually needed in the field. That is why the best place to start is with the people that are actually working in the field and can describe for you what is needed, or the companies that can tell you what they're looking for. 
 
 ## Step 3: I trained up. How do I do the job hunt? 
 1. Set up a profile and set alerts & notifications on the various Job posting sites like Linkedin Jobs, ZipRecruiter, dice, monster, indeed, etc for job postings that match the role you are looking for. 
