@@ -70,7 +70,7 @@ The S is IOT stands for security
 
 Securing the things that make civilized life possible. Factories, water treatment plants, power generation, power distribution, mining etc.
 
-| Role | Description |
+| Role/Path | Description |
 | --- | --- |
 | Offensive Security | Penetration testing, red team, vulnerability assessments. Finding bugs/weaknesses and reporting them to clients. |
 | Incident Response | Responding to breaches, identifying extent of compromise, and implementing preventive measures. |
