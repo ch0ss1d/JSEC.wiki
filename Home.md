@@ -70,6 +70,23 @@ The S is IOT stands for security
 
 Securing the things that make civilized life possible. Factories, water treatment plants, power generation, power distribution, mining etc.
 
+| Role | Description |
+| --- | --- |
+| Offensive Security | Penetration testing, red team, vulnerability assessments. Finding bugs/weaknesses and reporting them to clients. |
+| Incident Response | Responding to breaches, identifying extent of compromise, and implementing preventive measures. |
+| Security Operations Analyst (SOC) | Setting up security barriers, monitoring logs and alerts to identify and stop malicious activity. |
+| Management/Leadership | Overseeing teams, planning strategic goals, and coordinating security efforts. |
+| Security Engineering | Fixing security problems, setting up guardrails, and implementing security solutions. |
+| Threat Intelligence | Analyzing malicious actor activity, informing clients on emerging threats, and cataloging threat actors by TTPs. |
+| Reverse Engineering | Dissecting malware/viruses to understand and stop them. |
+| Forensics | Dealing with criminal devices, internal investigations, collecting evidence. |
+| Policy | Developing and implementing secure policies. |
+| Secure Code Development | Writing secure software. |
+| Cryptography | Developing codes, ciphers, and secure communication methods. |
+| Cryptocurrency | Working with secure digital currencies. |
+| Open Source Intelligence (OSINT) | Gathering intelligence from publicly available sources. |
+| Internet of Things (IoT) Security | Securing connected devices. |
+| Industrial Control Systems and Supervisory Control and Data Acquisition (ICS/SCADA) | Securing critical infrastructure (factories, power generation, water treatment). |
 
 ## Step 1: Work Backwards & Identify your Goal.
 The first step is to figure out what specialization and *role* you want to end up in. 
