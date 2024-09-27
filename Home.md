@@ -1,9 +1,10 @@
 Welcome to the JSEC wiki!
 
 # Getting Started in Cyber Security
-### *_Hold up! Which part of Cyber Security?_* 
+### *_Hold up! Which part of Cyber Security?_*
 
-There are various specializations within the field, each with their own study path and requirements. 
+
+<font color="red">There are various specializations within the field, each with their own study path and requirements.</font> 
 
 See the [SANS Security Roadmap](https://www.sans.org/cyber-security-skills-roadmap/) for a visual, detailed breakdown. 
 
