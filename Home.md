@@ -1,157 +1,109 @@
-Welcome to the JSEC wiki!
+# Getting started in cybersecurity
 
-# Getting Started in Cyber Security
-### *_Hold up! Which part of Cyber Security?_*
+Welcome to the **JSEC — Jews of Cyber Security** wiki. This guide is for students, career changers, and anyone exploring a future in the field.
 
+**Start with the role you want, then work backward.** Cybersecurity includes many specializations, each with different skills, working conditions, and routes into the profession.
 
-<font color="red">There are various specializations within the field, each with their own study path and requirements.</font> 
+## On this page
 
-See the [SANS Security Roadmap](https://www.sans.org/cyber-security-skills-roadmap/) for a visual, detailed breakdown. 
+- [Explore the career paths](#explore-the-career-paths)
+- [1. Choose a direction](#1-choose-a-direction)
+- [2. Build the right foundations](#2-build-the-right-foundations)
+- [3. Demonstrate your skills](#3-demonstrate-your-skills)
+- [4. Start your job search](#4-start-your-job-search)
+- [Government and cleared work in the U.S.](#government-and-cleared-work-in-the-us)
+- [Connect with JSEC](#connect-with-jsec)
 
-A *very* general breakdown: 
-- Offensive Security (Penetration Testing, Red Team, Vulnerability Assessments)
+## Explore the career paths
 
-Finding bugs/weaknesses and reporting them to clients. 
+These areas overlap, and job titles vary between employers. Use this overview to identify work that interests you, then explore the [SANS Cybersecurity Skills Roadmap](https://www.sans.org/cyber-security-skills-roadmap/) for more detail.
 
-- Incident Response
-
-The people who fly in when a breach has happened and help to figure out if the intruders are still there, what did they manage to do, and how to prevent it in the future.
-
-
-- Security Operations Analyst (SOC)
-
-Setting up security barriers, monitoring logs and alerts to identify and stop malicious activity.  
-
-- Management/Leadership
-
-The managers who know just enough of everything to be able to piece the team together and plan out strategic goals. 
-
-
-- Security Engineering
-
-Working on the inside to actually fix security problems and setup guardrails.
-
-
-- Threat Intelligence
-
-Studying the activity of malicious actors around the world, by industry and other metrics, in order to better inform clients on emerging threats. Cataloging threat actors by their TTPs.
-
-
-- Reverse Engineering
-
-Dissecting viruses, malware or malicious code to understand how they work and how to stop them. 
-
- 
-- Forensics
-
-Usually dealing with criminal devices, internal investigations, collecting evidence, often with *VERY* traumatizing content. 
-
-- Policy
-
-- Secure Code Development
-
-- Cryptography
-
-Codes, ciphers and other clandestine communications
-
-
-- Cryptocurrency
-
-...
-
-
-- Open Source Intelligence (OSINT)
-
-- Internet off Things (IoT)
-
-The S is IOT stands for security
-
-- Industrial Control Systems and Supervisory Control and Data Acquisition (ICS/SCADA)
-
-Securing the things that make civilized life possible. Factories, water treatment plants, power generation, power distribution, mining etc.
-
-| Role/Path | Description |
+| Area | What the work involves |
 | --- | --- |
-| Offensive Security | Penetration testing, red team, vulnerability assessments. Finding bugs/weaknesses and reporting them to clients. |
-| Incident Response | Responding to breaches, identifying extent of compromise, and implementing preventive measures. |
-| Security Operations Analyst (SOC) | Setting up security barriers, monitoring logs and alerts to identify and stop malicious activity. |
-| Management/Leadership | Overseeing teams, planning strategic goals, and coordinating security efforts. |
-| Security Engineering | Fixing security problems, setting up guardrails, and implementing security solutions. |
-| Threat Intelligence | Analyzing malicious actor activity, informing clients on emerging threats, and cataloging threat actors by TTPs. |
-| Reverse Engineering | Dissecting malware/viruses to understand and stop them. |
-| Forensics | Dealing with criminal devices, internal investigations, collecting evidence. |
-| Policy | Developing and implementing secure policies. |
-| Secure Code Development | Writing secure software. |
-| Cryptography | Developing codes, ciphers, and secure communication methods. |
-| Cryptocurrency | Working with secure digital currencies. |
-| Open Source Intelligence (OSINT) | Gathering intelligence from publicly available sources. |
-| Internet of Things (IoT) Security | Securing connected devices. |
-| Industrial Control Systems and Supervisory Control and Data Acquisition (ICS/SCADA) | Securing critical infrastructure (factories, power generation, water treatment). |
+| Offensive security | Penetration testing, red teaming, and vulnerability assessments: finding weaknesses, explaining their impact, and reporting how to address them. |
+| Incident response | Investigating breaches, determining the extent of compromise, containing threats, and helping organizations recover. |
+| Security operations (SOC) | Monitoring alerts and logs, investigating suspicious activity, and operating defenses. |
+| Security management and leadership | Leading teams, setting priorities, coordinating security work, and aligning it with organizational goals. |
+| Security engineering | Building and maintaining security controls, fixing weaknesses, and creating guardrails for other teams. |
+| Threat intelligence | Studying threat actors and their tactics, techniques, and procedures (TTPs) to help organizations anticipate threats. |
+| Reverse engineering and malware analysis | Examining software and malicious code to understand how they work and how to detect or stop them. |
+| Digital forensics | Collecting, preserving, and analyzing digital evidence for incident response, internal investigations, or legal proceedings. Some roles involve disturbing material. |
+| Security policy and governance | Developing policies, evaluating risks, and helping organizations meet security requirements. |
+| Secure software development | Designing, writing, and reviewing software with security in mind. |
+| Cryptography | Designing and analyzing methods for protecting information, verifying integrity, and authenticating communications. |
+| Blockchain and cryptocurrency security | Assessing the security of smart contracts, wallets, and the systems that support digital assets. |
+| Open source intelligence (OSINT) | Gathering and analyzing publicly available information to support investigations and security decisions. |
+| Internet of Things (IoT) security | Securing connected devices, their software, and the services they depend on. |
+| Industrial control systems (ICS/SCADA) security | Protecting industrial systems and critical infrastructure, including manufacturing, water treatment, and power generation and distribution. |
 
-## Step 1: Work Backwards & Identify your Goal.
-The first step is to figure out what specialization and *role* you want to end up in. 
-Take a few weeks and research the various paths that exist in Cyber Security. 
-Interview a few professionals in each field. Ask them things like:
-- What does a typical day at work look like?
-- How is the work/life balance? 
-- What is the average starting salary? 
-- What kind of potential for career growth over time is there for it? 
-- What's the market like? Are there entry level positions around? 
-- How long would it take to train up and become a strong candidate? 
-- Do you like to travel? Once a year? Once a month? Every other week?
-- Remote work - do want a job that allows working remotely? Completely onsite? Mix?
-- Do you want to be customer facing or internal?
-- Are you comfortable working in a windowless room and never being allowed to tell anyone what you're working on?
+## 1. Choose a direction
 
+Spend time researching a few roles before committing to a course or certification. Speak with professionals doing the work and, where possible, people who hire for it.
 
-## What if I am totally lost in technology? 
-You don't need to be a complete expert with years of experience in a given technology to become a security specialist. Having a security-centric background of knowledge (that you'll pick up) and approaching systems and programs from a security-centric perspective will allow you to see issues and solutions that others won't notice because that is not top of mind for them. 
+Useful questions to ask:
 
-If you'd like to get the basics of IT & Networking, check out a text book or youtube series on CompTIA Network+ material. 
+- **Daily work:** What does a typical day look like? Is the role hands-on, investigative, advisory, or managerial?
+- **Lifestyle:** What are the hours, on-call expectations, travel requirements, and remote or on-site arrangements?
+- **Career prospects:** What do entry-level opportunities, starting compensation, and longer-term growth look like in your location?
+- **Preparation:** Which skills matter most? What would make someone a credible junior candidate, and how long might that preparation take?
+- **Working environment:** Will you support customers or internal teams? Are there restrictions on where you work or what you can discuss publicly?
 
-If you'd like to get the basics of programming, take a Python course on Udemy. 
+## 2. Build the right foundations
 
-If you'd like a birds eye view of Cyber Security with a bit more detail, checkout books/videos on CompTIA Security+.
+You do not need to master every technology before getting started. Build the technical foundations your target role requires, and learn to examine systems from a security perspective.
 
-However, I'd highly suggest to get a sense of where you want to go before investing a lot of time, money, or effort on a course or program. 
+| Foundation | A starting point |
+| --- | --- |
+| IT and networking | Study networking fundamentals using a textbook or video series covering CompTIA Network+ material. |
+| Programming and scripting | Take an introductory Python course, such as a course on Udemy, and use it to build small projects. |
+| Broad security concepts | Use CompTIA Security+ books or videos to develop an overview of the field. |
 
-## Step 2: I have a target role. Now what? 
-Once you know which area you want to get into, you need to find out what it takes to get there.
+Studying the material does not mean you need to take every certification exam.
 
-The two most reliable ways on how to get that info are:
-1. Ask several professionals in the field. 
-2. Ask the companies that would be hiring you. 
+Next, compare current job descriptions with advice from practitioners and hiring teams. Identify the tools, techniques, and practical experience that recur, and build your learning plan around those needs.
 
-It really varies between the various fields. 
-For some, like Offensive Security / Penetration Testing, a certification like the [OSCP+](https://www.offsec.com/courses/campaigns/pen-200/?utm_campaign=Google-Ads_Brand_PPC_PWK_2020_Update_NAM=&utm_medium=cpc=&utm_source=google=&utm_source=adwords&utm_term=kwd=oscp:cid-9248778671:kwd-314572348942:dev-c:mt-e&utm_campaign=Brand_PPC_PWK_2020_Update_USA&utm_medium=ppc&utm_content=crid=416866894009&hsa_mt=e&hsa_ad=416866894009&hsa_net=adwords&hsa_src=g&hsa_kw=oscp&hsa_tgt=kwd-314572348942&hsa_cam=9248778671&hsa_acc=7794287291&hsa_ver=3&hsa_grp=92741699943&gad_source=1&gclid=CjwKCAjw6c63BhAiEiwAF0EH1Al6yCZsWJLJ6YXZDkZIxLDnzhUe4PI6mkkYPDcK8zdgCWH8wRMYmBoCqlIQAvD_BwE) would help you stand out as a strong candidate that is able to conduct a pen test and create a report. 
-In other areas, having a strong knowledge in a subset of tools and techniques is what is required to stand out.
+For example, [OffSec's PEN-200 and OSCP/OSCP+ path](https://www.offsec.com/courses/pen-200/) focuses on penetration testing. Its relevance depends on the role you are pursuing; it is not a universal starting point for cybersecurity.
 
-> :warning: **Beware!:**, educational programs and even certification programs are always playing catch up to what is actually needed in the field. That is why the best place to start is with the people that are actually working in the field and can describe for you what is needed, or the companies that can tell you what they're looking for. 
+> **Before investing:** Check the prerequisites, content, cost, and relevance of a program. Courses and certifications can help, but they are not substitutes for practical skills or a guarantee of employment.
 
-## Step 3: I trained up. How do I do the job hunt? 
-1. Set up a profile and set alerts & notifications on the various Job posting sites like Linkedin Jobs, ZipRecruiter, dice, monster, indeed, etc for job postings that match the role you are looking for. 
-2. Apply to jobs, even if you don't match their requirements 100%. Regardless of outcome, any feedback you receive is helpful information. Additionally, it is networking because the company finds out about you and may have a suitable position at a later point. 
-3. Reach out to Cyber Security Recruiters on LinkedIn. 
-4. Networking! Go to in person or virtual meetups and introduce yourself to people. Oftentimes companies offer $ incentives/bonuses to employees that refer someone to the company that ends up getting hired. 
-5. Make a list of companies that would be hiring for a role like yours. (For example, for Pen Testing, you can list out all Consultancies that offer Pen Test services, or big companies like Verizon that have internal pen test teams.) Reach out to them with an intro and your resume and ask them if they have any paid internships or junior positions (or w/e you are looking for). There's no loss in this and has landed people jobs in the past! 
-  
-## How Do I prove my skills?
+## 3. Demonstrate your skills
 
-Capture the flag (CTFs)
+Choose activities that help you show the work you want to do:
 
-Hack the box
+- Practice in capture-the-flag (CTF) challenges and training labs, including Hack The Box and TryHackMe.
+- Build small projects and explain what you learned, how you approached the problem, and what you would improve.
+- Contribute code, documentation, or fixes to open source projects.
+- Volunteer at security conferences to contribute to the community and meet practitioners.
 
-Try Hack me
+Create a small portfolio of work you can discuss in an interview. Share only material you are allowed to publish, and follow each lab's rules about write-ups. Practice on systems you own or have explicit permission to test.
 
-Contribute to open source projects
+## 4. Start your job search
 
-Volunteer/Help at Security Conferences
+1. **Set up targeted alerts.** Use job boards such as LinkedIn Jobs, Indeed, Dice, or ZipRecruiter, as well as employers' own career pages. Search for relevant skills and alternative job titles.
+2. **Apply thoughtfully.** You do not need to match every preferred qualification. Tailor your resume to the role and make your relevant skills and projects easy to find.
+3. **Connect with recruiters.** Introduce yourself to recruiters who work with cybersecurity roles and explain what you are looking for.
+4. **Meet people in the field.** Attend local or virtual meetups and conferences. Build relationships, ask questions, and look for ways to contribute. Referrals can help when there is a suitable opening.
+5. **Contact relevant employers.** Make a list of organizations that hire for your target role. Ask about paid internships, junior positions, or upcoming opportunities. For penetration testing, for example, consider both consultancies and organizations with internal testing teams.
+6. **Learn from the process.** Track applications, follow up professionally, and use any feedback you receive to improve your preparation.
 
-# Commercial vs Government and Cleared work (USA Specific)
-1. USA Citizen
-2. Meet SEED 3 criteria
-3. Have an existing clearance or have a government agency or a defense contractor willing to sponsor them
-4. Ready to wait 3 weeks to 3 years while clearance is investigated and adjudicated  
-5. join us https://www.reddit.com/r/SecurityClearance/new/
+## Government and cleared work in the U.S.
 
-Working for a defense contractor vs working for a government agency
+A government agency and a government contractor are different kinds of employers. Review each posting for its citizenship, clearance, location, and other requirements; not every government-related role requires access to classified information.
+
+For roles that require a security clearance:
+
+- The employing organization initiates the process when the position requires it; you cannot apply for a clearance independently.
+- Eligibility is assessed under the applicable national security standards. The relevant adjudicative guidelines are **SEAD 4**.
+- Processing time varies by the role and the individual's circumstances. Ask the employer about sponsorship, existing-clearance requirements, and how the process affects your start date.
+
+See the official DCSA [clearance FAQs](https://www.dcsa.mil/Trust-Decision-Adjudications/FAQS-Trust-Decision-Adjudications/) and [investigation process overview](https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Applicants/Investigations-Clearance-Process/). The [SecurityClearance subreddit](https://www.reddit.com/r/SecurityClearance/new/) is an informal discussion forum, not an official source of eligibility advice.
+
+## Connect with JSEC
+
+JSEC brings together Jewish cybersecurity professionals, students, and enthusiasts to exchange ideas and help one another grow. Our Signal community discusses current infosec events, professional questions, and opportunities to support one another.
+
+- [Learn about JSEC and joining the community](https://jseccybercon.com/community/)
+- [Explore the JSEC resource collection](https://jseccybercon.com/resources/)
+- [See plans for the next JSEC CyberCon](https://jseccybercon.com/conference/)
+
+Have a correction or a useful resource to suggest? Share it with the JSEC community so this guide can continue to improve.
